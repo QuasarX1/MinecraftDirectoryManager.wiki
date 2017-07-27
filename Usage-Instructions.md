@@ -10,7 +10,7 @@ Changed to the selected directory can be undone back to the last time the "Updat
 ## Resource Packs Tab
 Here the resource packs contained in the resourcepacks folder of the selected directory can be removed and added form a list of available resource packs contained by the application. This list can also be edited from this tab.
 
-Changed to the selected directory can be undone back to the last time the "Update Resource Packs " button was selected.
+Changed to the selected directory can be undone back to the last time the "Update Resource Packs" button was selected.
 
 ## Saves Tab
 Here the saves contained in the saves folder of the selected directory can be removed and added form a list of available saves contained by the application. This list can also be edited from this tab.
